@@ -43,6 +43,9 @@ public class multiple_browser_Demo {
 		driver.quit();
 		
 	}
+	
+	
+	
 	@Test(priority=1)
 	public void FirefoxTest() {
 		FirefoxDriver driver = new FirefoxDriver();
@@ -74,6 +77,9 @@ public class multiple_browser_Demo {
 		}
 		driver.quit();
 	}
+	
+	
+
 	@Test(priority=0)
 	public void firefoxTest() {
 		EdgeDriver driver = new EdgeDriver();
